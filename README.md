@@ -19,6 +19,3 @@ The parameter studies and the catalogue of 148 predefined electrode geometries u
 | [C++ and CUDA implementation](cpp/preflame_cpp_cuda/) | The compiled implementation. Its [Python interface](python/ecsp_cpp_cuda/) handles builds and data exchange. |
 | [Tests](tests/) | Checks for geometry, study inputs, and reporting. The [model test suite](python/tests/) covers numerical and software behavior. |
 
-## Interpreting the evidence
-
-The default configuration carries the label `literature_nominal_uncalibrated`. It combines published measurements with nominal assumptions. Quantitative predictions for a particular sample require calibration and comparison with independent measurements. The archived test reports document software checks for specific versions.
