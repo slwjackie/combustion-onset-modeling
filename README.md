@@ -8,7 +8,7 @@ How does electrode geometry change the way an electrically controlled solid prop
 - When comparing two layouts, how much of the difference persists after matching their electrode contact areas?
 - Which predictions can be checked against measurements, and which depend on material properties taken from the literature?
 
-The parameter studies and the catalogue of 148 fixed geometries use the same pre-ignition model. They differ in how they construct the geometries and choose a reference for comparison. The current studies evaluate predefined cases. Historical reports also describe designs selected by NSGA-II, a multi-objective evolutionary algorithm.
+The parameter studies and the catalogue of 148 predefined electrode geometries use the same pre-ignition model. In the catalogue study, each geometry is compared with a staggered reference of matching electrode contact area so that differences can be interpreted with contact area held constant.
 
 ## Reading the repository
 
