@@ -2,7 +2,7 @@
 
 ## What the model predicts
 
-An electrically controlled solid propellant can carry current before any flame is visible. The pre-ignition model follows the electrical, thermal, and chemical changes in the condensed material during that interval. Current flow generates heat. As that heat spreads through the material, the local temperature changes the modeled decomposition rate. The code tracks the progress of decomposition alongside temperature.
+An electrically controlled solid propellant can carry current before any flame is visible. The pre-ignition model follows the electrical, thermal, and chemical changes in the condensed material during that interval. Current flow generates heat. As that heat spreads through the material, the local temperature changes the modeled decomposition rate. The code tracks the progress of decomposition alongside temperature. The default model uses published data and nominal assumptions and has not been calibrated to a specific sample. 
 
 The reported onset time is the first time the model's criterion is satisfied. An experimental ignition delay can instead refer to the first visible light in a video. Comparing those times requires an explicit definition of the observed event. The current pre-ignition solver does not predict the motion of a gas-phase flame.
 
